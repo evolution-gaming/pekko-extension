@@ -92,7 +92,7 @@ object Dependencies {
   }
 
   object RabbitMq {
-    val AmqpClient = "com.rabbitmq" % "amqp-client" % "5.38.0"
+    val AmqpClient = "com.rabbitmq" % "amqp-client" % "5.39.0"
   }
 
   object Logback {
